@@ -1,4 +1,39 @@
-        .list_styling{
+*,*::before , *::after{
+    margin:0;
+    padding:0;
+}
+
+:root{
+    --primary-color:#100c20;
+}
+
+
+
+body{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    padding:0;
+    margin:0;
+    min-height:100vh;
+}
+
+#main_container{
+    width:auto;
+    max-width:600px;
+    border:3px solid var(--primary-color);
+    height:100px;
+    max-height:300px;
+    padding:10px;
+}
+
+#main_container > h1{
+    text-align: center;
+}
+
+
+
+.list_styling{
             color:white;
             background-color: black; 
             padding:10px;
@@ -7,4 +42,4 @@
             display:flex;
             justify-content: space-between;
             width:400px;
-        }
+}
