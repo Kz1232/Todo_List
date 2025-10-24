@@ -5,6 +5,8 @@
 
 :root{
     --primary-color:#100c20;
+    --secondary-color:rgb(209, 209, 225);
+    --tertiary-color:rgb(168, 209, 168);
 }
 
 
@@ -39,6 +41,25 @@ body{
     display:flex;
     flex-direction: column;
     gap:10px;
+}
+
+form{
+    display: flex;
+    justify-content: space-between;
+    width:300px;
+}
+
+form > input{
+    width:70%;
+    background-color:var(--secondary-color);
+    padding:5px;
+    border:2px solid var(--primary-color);
+}
+
+form > button{
+    width:20%;
+    background-color: var(--tertiary-color);
+    padding:5px;
 }
 
 
