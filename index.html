@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo_app</title>
+
+    <style>
+        .list_styling{
+            color:white;
+            background-color: black; 
+            padding:10px;
+            text-align: center;
+            list-style: none;
+            display:flex;
+            justify-content: space-between;
+            width:400px;
+        }
+    </style>
+</head>
+<body>
+    <section>
+        <h1>Todo List App</h1>
+        <form>
+            <label for="task">Enter the task</label>
+            <input type="text" id="task">
+            <button>Submit</button>
+        </form>
+        <ul>
+
+        </ul>
+    </section>
+    <script>
+        const formElement = document.querySelector('form');
+        const inputElement = document.querySelector('input');
+        const unorderedList = document.querySelector('ul');
+
+
+        formElement.addEventListener('submit',(event)=>{
+            event.preventDefault();
+            
+            const newlist = document.createElement("li");
+            newlist.textContent = inputElement.value;
+            newlist.classList.add('list_styling');
+
+
+            removebtn = document.createElement('button');
+            removebtn.value = "Delete";
+            removebtn.textContent = "Delete";
+
+            removebtn.addEventListener('click',()=> newlist.remove());
+            
+
+            newlist.appendChild(removebtn);
+            unorderedList.appendChild(newlist);
+        })
+    </script>
+</body>
+</html>
