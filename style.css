@@ -1,0 +1,10 @@
+        .list_styling{
+            color:white;
+            background-color: black; 
+            padding:10px;
+            text-align: center;
+            list-style: none;
+            display:flex;
+            justify-content: space-between;
+            width:400px;
+        }
